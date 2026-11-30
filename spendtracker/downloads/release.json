@@ -1,23 +1,24 @@
 {
-  "version": "1.3.65",
-  "versionCode": 69,
-  "date": "2026-11-28",
-  "url": "/downloads/spendtracker-1.3.65-arm64.apk",
-  "sha256": "e1664ea6282f7053397e87dd750f16253ea0e3c5004e8cadff9947d910143c55",
-  "bytes": 29398382,
+  "version": "1.3.66",
+  "versionCode": 70,
+  "date": "2026-11-30",
+  "url": "/downloads/spendtracker-1.3.66-arm64.apk",
+  "sha256": "e0e3ffad34e1ff3bf40d5e925a47576c253c17a152bd462b16e062c270d7340f",
+  "bytes": 29399826,
   "notes": [
-    "調整個別專案篩選縮排，並加深篩選按鈕底色",
-    "改善深色月曆與週曆紀錄卡片，保留專案色差並提高文字對比"
+    "分類設定標示無紀錄項目，群組支援循環上移與下移",
+    "數字鍵盤改為四列，關閉時套用輸入，無效算式保留供修正",
+    "加深群組選項與確認按鈕底色"
   ],
   "patches": [
     {
-      "fromVersionCode": 68,
+      "fromVersionCode": 69,
       "format": "stpatch-v1",
-      "url": "/downloads/spendtracker-1.3.65-from-68.stpatch",
-      "sha256": "af071a143616d07eb50d9df18be257310cc60946b0b2ca075904166036b92d86",
-      "bytes": 4104383,
-      "baseSha256": "dda34420c3d63828d84995c625042bd40f03579a0e6c64fe7d80248367698804",
-      "baseBytes": 29397902
+      "url": "/downloads/spendtracker-1.3.66-from-69.stpatch",
+      "sha256": "de7bf6f2458574fbe2789c10cca635222e0a376291bfda32ceca907834340942",
+      "bytes": 6489592,
+      "baseSha256": "e1664ea6282f7053397e87dd750f16253ea0e3c5004e8cadff9947d910143c55",
+      "baseBytes": 29398382
     }
   ],
   "downloadPage": "/downloads/install.html"
