@@ -1,24 +1,23 @@
 {
-  "version": "1.3.68",
-  "versionCode": 72,
+  "version": "1.3.69",
+  "versionCode": 73,
   "date": "2026-12-01",
-  "url": "/downloads/spendtracker-1.3.68-arm64.apk",
-  "sha256": "edae33e3567151622c4d08621c5f629568bac68cde141474359ba0b702d65ec3",
-  "bytes": 29404862,
+  "url": "/downloads/spendtracker-1.3.69-arm64.apk",
+  "sha256": "0cc29f0cf857b9fd82b74d6c3311b90b23771c759ef6ae36d6035c8423bb7426",
+  "bytes": 29405086,
   "notes": [
-    "篩選後可還原原本清單位置，篩選條件隨檢視模式切換",
-    "調整統計與心情明細、結算及週期紀錄操作列",
-    "記帳與事件可顯示距離上一筆同類紀錄的時間間隔"
+    "切換時間區間時，依滾輪目前時間帶入前後相鄰紀錄的時間",
+    "排除尚未開始的紀錄，跨日區間保留各自日期，並可手動調整"
   ],
   "patches": [
     {
-      "fromVersionCode": 71,
+      "fromVersionCode": 72,
       "format": "stpatch-v1",
-      "url": "/downloads/spendtracker-1.3.68-from-71.stpatch",
-      "sha256": "680bf76d99e6571fd54a8a387b8bc9a1e3be5b77c8cdb3e9b1e049f3d410a1d9",
-      "bytes": 6494628,
-      "baseSha256": "c5376b84b8111b1853fca0d88186bfc5e79df2a2ce65779fd6342a3f0b22e9a1",
-      "baseBytes": 29401418
+      "url": "/downloads/spendtracker-1.3.69-from-72.stpatch",
+      "sha256": "2c65efac4a1c9c25ba506ce1e583bebcd614e646b0d47215e8a46c06abf9f71f",
+      "bytes": 6382745,
+      "baseSha256": "edae33e3567151622c4d08621c5f629568bac68cde141474359ba0b702d65ec3",
+      "baseBytes": 29404862
     }
   ],
   "downloadPage": "/downloads/install.html"
