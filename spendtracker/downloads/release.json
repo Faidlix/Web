@@ -1,23 +1,23 @@
 {
-  "version": "1.3.70",
-  "versionCode": 74,
-  "date": "2026-12-02",
-  "url": "/downloads/spendtracker-1.3.70-arm64.apk",
-  "sha256": "188c69b684ab0a3dbf37d16c3248020a811b9663cb32a093c35a36d1b45d5e6c",
-  "bytes": 29407286,
+  "version": "1.3.71",
+  "versionCode": 75,
+  "date": "2026-12-07",
+  "url": "/downloads/spendtracker-1.3.71-arm64.apk",
+  "sha256": "0adf2283e1f812c6eabb2ebc1f01c1706ab09bb756fe1dd167586f7db242fcef",
+  "bytes": 29410362,
   "notes": [
-    "載具頁新增財政部消費發票、中獎發票及通知設定入口",
-    "顯示間隔改為按鈕，既有發票支出紀錄保留可讀"
+    "新增清單搜尋，可查分類、事件、備註、地點及金額日期等資訊",
+    "搜尋支援日、週、月範圍，切換區間時保留關鍵字並沿用篩選排序"
   ],
   "patches": [
     {
-      "fromVersionCode": 73,
+      "fromVersionCode": 74,
       "format": "stpatch-v1",
-      "url": "/downloads/spendtracker-1.3.70-from-73.stpatch",
-      "sha256": "224f59fcde93b7e8e6567350932d418729ee2dbe9f7872f2883d2e7bc9024986",
-      "bytes": 4235349,
-      "baseSha256": "0cc29f0cf857b9fd82b74d6c3311b90b23771c759ef6ae36d6035c8423bb7426",
-      "baseBytes": 29405086
+      "url": "/downloads/spendtracker-1.3.71-from-74.stpatch",
+      "sha256": "d196137d135675fcf94b8f3fff862b11071268050680dc8b33c909b710d2b914",
+      "bytes": 4238425,
+      "baseSha256": "188c69b684ab0a3dbf37d16c3248020a811b9663cb32a093c35a36d1b45d5e6c",
+      "baseBytes": 29407286
     }
   ],
   "downloadPage": "/downloads/install.html"
