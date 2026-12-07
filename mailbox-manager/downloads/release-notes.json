@@ -1,5 +1,5 @@
 {
-  "versionCode": 36,
-  "sha256": "46d362b45ee883dacda8f58b7797f7290089a88bc6ff4e8a51c4d6459014ac4a",
-  "summary": "• 可連結並保留多個 Gmail 帳號。\n• 修正部分 Gmail 信件無法開啟的問題。\n• 資料夾篩選列可左右滑動。"
+  "versionCode": 37,
+  "sha256": "14a6865c5cf4fb2ad5af15422430b620cbf7a96766e024237905589cc81f4b66",
+  "summary": "• 開啟 App 或回到前景時檢查新版。\n• 發現新版時顯示版本與更新摘要。\n• 按「確認更新」即可開始背景下載。"
 }
