@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "targetVersionCode": 36,
+  "targetSha256": "46d362b45ee883dacda8f58b7797f7290089a88bc6ff4e8a51c4d6459014ac4a",
   "patches": [
     {
       "fromVersionCode": 35,
