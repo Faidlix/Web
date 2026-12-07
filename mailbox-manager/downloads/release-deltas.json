@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "targetVersionCode": 36,
+  "patches": [
+    {
+      "fromVersionCode": 35,
+      "fromSha256": "a701a93976010441250f7b97fbde48d63d518ba3dcc75cd1365acf7a87b99b49",
+      "downloadUrl": "https://faidlix.github.io/Web/mailbox-manager/downloads/mailbox-manager-35-to-36.mbd",
+      "sha256": "a4d4d2ac79ebc71b2e218da111d7d329e8f9b032f0b1c5f8ff5898e3f0cc9c3c",
+      "sizeBytes": 2917634
+    }
+  ]
+}
