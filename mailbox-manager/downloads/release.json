@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.1.37",
-  "versionCode": 37,
+  "versionName": "0.1.38",
+  "versionCode": 38,
   "packageName": "com.faidlix.mailboxmanager",
-  "downloadUrl": "https://faidlix.github.io/Web/mailbox-manager/downloads/mailbox-manager-0.1.37-oauth-release.apk",
-  "sha256": "14a6865c5cf4fb2ad5af15422430b620cbf7a96766e024237905589cc81f4b66",
-  "sizeBytes": 3747913,
+  "downloadUrl": "https://faidlix.github.io/Web/mailbox-manager/downloads/mailbox-manager-0.1.38-oauth-release.apk",
+  "sha256": "e2b730ef8cf6f1dbc38a7796d73ad704d3d641d0a026e24a4b9c7a7f6e951f9a",
+  "sizeBytes": 3748557,
   "signingCertificateSha256": "5f74b5df9e4c21fdbb590e39a807111578aa22cb0286558d0d6d1721174d0a12"
 }

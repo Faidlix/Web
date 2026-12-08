@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "targetVersionCode": 37,
-  "targetSha256": "14a6865c5cf4fb2ad5af15422430b620cbf7a96766e024237905589cc81f4b66",
+  "targetVersionCode": 38,
+  "targetSha256": "e2b730ef8cf6f1dbc38a7796d73ad704d3d641d0a026e24a4b9c7a7f6e951f9a",
   "patches": [
     {
-      "fromVersionCode": 36,
-      "fromSha256": "46d362b45ee883dacda8f58b7797f7290089a88bc6ff4e8a51c4d6459014ac4a",
-      "downloadUrl": "https://faidlix.github.io/Web/mailbox-manager/downloads/mailbox-manager-36-to-37.mbd",
-      "sha256": "7a4447813f5cda6bc10c42a1269a11d7d9030f35c7c3b8720a26dd120cd3d8d3",
-      "sizeBytes": 2876393
+      "fromVersionCode": 37,
+      "fromSha256": "14a6865c5cf4fb2ad5af15422430b620cbf7a96766e024237905589cc81f4b66",
+      "downloadUrl": "https://faidlix.github.io/Web/mailbox-manager/downloads/mailbox-manager-37-to-38.mbd",
+      "sha256": "06617de1fec233fd62fd26b640e8ec4fe00e9cabfa6dd0c638aa2825bf6c0c24",
+      "sizeBytes": 2907357
     }
   ]
 }
