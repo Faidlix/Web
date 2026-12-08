@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MailBox Manager 隱私權政策｜Privacy Policy</title>
+  <style>
+    body { margin: 0; background: #f3f4ee; color: #17231d; font: 1rem/1.65 system-ui, sans-serif; }
+    main { max-width: 48rem; margin: auto; padding: 2rem 1.25rem; }
+    h1, h2, h3 { line-height: 1.25; }
+    section { margin-block: 2rem; }
+    a { color: #194c39; }
+    nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>MailBox Manager 隱私權政策</h1>
+    <p>2026 年 12 月 8 日更新</p>
+    <nav aria-label="頁面導覽"><a href="./install.html">產品與下載</a><a href="#en" lang="en">English</a></nav>
+  </header>
+  <section aria-labelledby="zh-scope">
+    <h2 id="zh-scope">適用範圍</h2>
+    <p>本政策適用於 MailBox Manager 網頁、Android App 及其 OAuth 與郵件 API 服務。連結 Gmail 須由你在 Google 授權頁確認。Yahoo 存取仍待 Yahoo 審核及啟用。若獲准，預定以 OAuth 授權的 IMAP 讀取 Yahoo 郵件及資料夾，並同步信件狀態。實際可用功能依核准範圍及實作而定。</p>
+    <h2>處理的資料與用途</h2>
+    <p>連結後，服務會處理電郵地址、顯示名稱、授權憑證及同步時間。為顯示、搜尋、分類及管理信箱，會從郵件服務商取用資料夾、標籤、信件識別碼、主旨、寄收件者、時間、已讀與星號狀態、摘要，以及操作所需的信件內文與附件資料。寄信或回覆時，會將你提供的收件者、內容和相關信件資訊交給郵件服務商。下載或分享時，匯出的檔案會交由你選擇的儲存位置或應用程式處理。</p>
+    <h2>託管與資料傳輸</h2>
+    <p>私人網頁由 ChatGPT Sites 託管。網頁與 Android App 透過 HTTPS 呼叫由 Sites 託管的 MailBox OAuth 與郵件服務。服務與你連結的郵件服務商交換授權及郵件資料，並使用 Cloudflare Worker 與 D1 處理請求及保存部分連結與同步狀態。郵件清單及內容按需取得，畫面可能在使用期間暫存清單。GitHub Pages 提供公開產品資訊、政策與 APK 下載。</p>
+    <h2>保留、解除連結與撤銷授權</h2>
+    <p>授權資料以加密形式保存在登入工作階段或後端資料庫。工作階段另有有效期限，資料庫紀錄的刪除時間可能與工作階段到期時間不同。匯出檔案保留於你選擇的位置，由你管理。</p>
+    <p>你可在「信箱帳號設定」按「移除」。多 Gmail 帳號模式會刪除所選帳號的後端連結紀錄，舊式單帳號連結則清除該用戶端的登入 Cookie。遠端信件仍留在郵件服務商。若要撤銷已授予的存取權，可到 Google 帳戶的第三方連結管理頁，或在 Yahoo 功能啟用後到 Yahoo 帳戶的應用程式授權設定處理。</p>
+    <h2>聯繫</h2>
+    <p>隱私問題或資料請求可透過 MailBox Manager 的 GitHub 專案聯繫維護者。GitHub Issues 為公開討論區，請以一般問題描述聯繫，將帳密、授權憑證和私人信件留在自己的帳號內。<a href="https://github.com/Faidlix/MailBox-Manager-/issues">MailBox Manager GitHub Issues</a></p>
+  </section>
+  <section id="en" lang="en" aria-labelledby="en-title">
+    <h2 id="en-title">MailBox Manager Privacy Policy</h2>
+    <p>Updated December 8, 2026</p>
+    <h3>Scope</h3>
+    <p>This policy covers the MailBox Manager website, Android app, and its OAuth and mail API service. You authorize Gmail on Google's consent screen. Yahoo access is pending review and activation. If approved, the intended use is OAuth-authorized IMAP access to read Yahoo messages and folders and synchronize message state. Availability depends on the approved scope and implementation.</p>
+    <h3>Data and purposes</h3>
+    <p>Connecting a mailbox involves processing your email address, display name, authorization credentials, and sync time. To display, search, organize, and manage mail, the service retrieves folders, labels, message identifiers, subjects, sender and recipient details, timestamps, read and star status, snippets, and message bodies or attachment data as needed. Sending or replying passes the recipients, content, and related message information to your mail provider. Exports go to the storage location or application you select.</p>
+    <h3>Hosting and data transfers</h3>
+    <p>ChatGPT Sites hosts the restricted mailbox website. The website and Android app use HTTPS to call the Sites-hosted MailBox OAuth and mail service. This service exchanges authorization and mail data with the provider you connect. Cloudflare Workers and D1 handle requests and store certain connection and sync records. Mail content and lists are fetched on demand, and the interface may keep list data during use. GitHub Pages serves public product information, this policy, and APK downloads.</p>
+    <h3>Retention, disconnecting, and revocation</h3>
+    <p>Authorization data is encrypted in the session or backend database. Sessions have expiration rules. Database records may persist beyond session expiration. You control exported files at the locations you select.</p>
+    <p>To disconnect a mailbox, select Remove in Mailbox Account Settings. For multi-account Gmail, this deletes the selected account's backend connection record. Legacy single-account connections clear the client session cookie. Messages remain with the provider. To revoke your grant, use Google's third-party connections settings or Yahoo's account app permissions once Yahoo integration is available.</p>
+    <h3>Contact</h3>
+    <p>For privacy questions or data requests, contact the maintainer through the MailBox Manager GitHub project. GitHub Issues is public. Keep passwords, authorization credentials, and private mail out of issue posts. <a href="https://github.com/Faidlix/MailBox-Manager-/issues">MailBox Manager GitHub Issues</a></p>
+  </section>
+</main>
+</body>
+</html>
