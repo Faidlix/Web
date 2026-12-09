@@ -1,23 +1,23 @@
 {
-  "version": "1.3.73",
-  "versionCode": 77,
+  "version": "1.3.74",
+  "versionCode": 78,
   "date": "2026-12-09",
-  "url": "/downloads/spendtracker-1.3.73-arm64.apk",
-  "sha256": "edebaa92ad8e10cbc107ce04cbc4a118cca18b0f5916724141ad93066ea08d1e",
-  "bytes": 29414742,
+  "url": "/downloads/spendtracker-1.3.74-arm64.apk",
+  "sha256": "bb90083ac8e9a66be6e894413abda9422867cca1279d7a06417c1481092f8cb9",
+  "bytes": 29418742,
   "notes": [
-    "清單與編輯表單縮圖可放大預覽，編輯表單另設附件刪除按鈕",
-    "支出明細新增總計、現金與信用篩選，分類內顯示備註及更多紀錄資訊"
+    "照片預覽貼合直橫比例，支援雙指縮放、拖曳與縮放還原",
+    "子彈窗關閉時逐層返回，回到支出明細保留付款篩選"
   ],
   "patches": [
     {
-      "fromVersionCode": 76,
+      "fromVersionCode": 77,
       "format": "stpatch-v1",
-      "url": "/downloads/spendtracker-1.3.73-from-76.stpatch",
-      "sha256": "49584f097b135c45dc4b5adb7eb78366bc1e678fa29c3d3fdb3c9c96b5c3e7a0",
-      "bytes": 4120743,
-      "baseSha256": "56ab5bb35e9db7e734c9dc3dc8c4b22d726e16a959804053f6cbd1d043e84d7e",
-      "baseBytes": 29411238
+      "url": "/downloads/spendtracker-1.3.74-from-77.stpatch",
+      "sha256": "136f7cc9bb313539e1a00e416e32ff7712817b60d4c24f664f70679b8a76f92d",
+      "bytes": 6508508,
+      "baseSha256": "edebaa92ad8e10cbc107ce04cbc4a118cca18b0f5916724141ad93066ea08d1e",
+      "baseBytes": 29414742
     }
   ],
   "downloadPage": "/downloads/install.html"
