@@ -1,23 +1,23 @@
 {
-  "version": "1.3.72",
-  "versionCode": 76,
-  "date": "2026-12-08",
-  "url": "/downloads/spendtracker-1.3.72-arm64.apk",
-  "sha256": "56ab5bb35e9db7e734c9dc3dc8c4b22d726e16a959804053f6cbd1d043e84d7e",
-  "bytes": 29411238,
+  "version": "1.3.73",
+  "versionCode": 77,
+  "date": "2026-12-09",
+  "url": "/downloads/spendtracker-1.3.73-arm64.apk",
+  "sha256": "edebaa92ad8e10cbc107ce04cbc4a118cca18b0f5916724141ad93066ea08d1e",
+  "bytes": 29414742,
   "notes": [
-    "事件列分開點按：心情圖示篩選心情、名稱篩選事件，右側空白開啟編輯",
-    "改善預定與舊事件編輯，已移除心情仍可使用預設外觀"
+    "清單與編輯表單縮圖可放大預覽，編輯表單另設附件刪除按鈕",
+    "支出明細新增總計、現金與信用篩選，分類內顯示備註及更多紀錄資訊"
   ],
   "patches": [
     {
-      "fromVersionCode": 75,
+      "fromVersionCode": 76,
       "format": "stpatch-v1",
-      "url": "/downloads/spendtracker-1.3.72-from-75.stpatch",
-      "sha256": "14ee7c82e5fc53512956cf548fdf20ca60abf8a9107f0d7f490dcbf8fedf6632",
-      "bytes": 6450446,
-      "baseSha256": "0adf2283e1f812c6eabb2ebc1f01c1706ab09bb756fe1dd167586f7db242fcef",
-      "baseBytes": 29410362
+      "url": "/downloads/spendtracker-1.3.73-from-76.stpatch",
+      "sha256": "49584f097b135c45dc4b5adb7eb78366bc1e678fa29c3d3fdb3c9c96b5c3e7a0",
+      "bytes": 4120743,
+      "baseSha256": "56ab5bb35e9db7e734c9dc3dc8c4b22d726e16a959804053f6cbd1d043e84d7e",
+      "baseBytes": 29411238
     }
   ],
   "downloadPage": "/downloads/install.html"
