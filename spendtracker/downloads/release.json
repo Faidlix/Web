@@ -1,23 +1,23 @@
 {
-  "version": "1.3.74",
-  "versionCode": 78,
-  "date": "2026-12-09",
-  "url": "/downloads/spendtracker-1.3.74-arm64.apk",
-  "sha256": "bb90083ac8e9a66be6e894413abda9422867cca1279d7a06417c1481092f8cb9",
-  "bytes": 29418742,
+  "version": "1.3.75",
+  "versionCode": 79,
+  "date": "2026-12-10",
+  "url": "/downloads/spendtracker-1.3.75-arm64.apk",
+  "sha256": "ba2641562b8b48de6d976a3beb4b524099cba070882170ce4927528065e00c1b",
+  "bytes": 29421710,
   "notes": [
-    "照片預覽貼合直橫比例，支援雙指縮放、拖曳與縮放還原",
-    "子彈窗關閉時逐層返回，回到支出明細保留付款篩選"
+    "Google 紀錄顯示關聯狀態，可解除連結並保留雙方資料，匯入略過重複內容",
+    "點清單備註可編輯，分類名稱優先顯示；調整 Google 匯入視窗與新增選單收合操作"
   ],
   "patches": [
     {
-      "fromVersionCode": 77,
+      "fromVersionCode": 78,
       "format": "stpatch-v1",
-      "url": "/downloads/spendtracker-1.3.74-from-77.stpatch",
-      "sha256": "136f7cc9bb313539e1a00e416e32ff7712817b60d4c24f664f70679b8a76f92d",
-      "bytes": 6508508,
-      "baseSha256": "edebaa92ad8e10cbc107ce04cbc4a118cca18b0f5916724141ad93066ea08d1e",
-      "baseBytes": 29414742
+      "url": "/downloads/spendtracker-1.3.75-from-78.stpatch",
+      "sha256": "91be9a64ed83513ea5950bf67f59d502ed18b7ef7c581db242a5191c8f65132d",
+      "bytes": 6511476,
+      "baseSha256": "bb90083ac8e9a66be6e894413abda9422867cca1279d7a06417c1481092f8cb9",
+      "baseBytes": 29418742
     }
   ],
   "downloadPage": "/downloads/install.html"
