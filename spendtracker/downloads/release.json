@@ -1,23 +1,23 @@
 {
-  "version": "1.3.75",
-  "versionCode": 79,
-  "date": "2026-12-10",
-  "url": "/downloads/spendtracker-1.3.75-arm64.apk",
-  "sha256": "ba2641562b8b48de6d976a3beb4b524099cba070882170ce4927528065e00c1b",
-  "bytes": 29421710,
+  "version": "1.3.76",
+  "versionCode": 80,
+  "date": "2026-12-11",
+  "url": "/downloads/spendtracker-1.3.76-arm64.apk",
+  "sha256": "61df62474f1ece9f2a8facede1a0c4ab86e6221095af85fbaddd15769788d23c",
+  "bytes": 29425318,
   "notes": [
-    "Google 紀錄顯示關聯狀態，可解除連結並保留雙方資料，匯入略過重複內容",
-    "點清單備註可編輯，分類名稱優先顯示；調整 Google 匯入視窗與新增選單收合操作"
+    "Google 關聯視窗可刷新日期與時段，修改時間後儲存會同步到原 Google 紀錄",
+    "已關聯標示固定換行；解除後可直接刪除本機紀錄，取消刪除返回編輯"
   ],
   "patches": [
     {
-      "fromVersionCode": 78,
+      "fromVersionCode": 79,
       "format": "stpatch-v1",
-      "url": "/downloads/spendtracker-1.3.75-from-78.stpatch",
-      "sha256": "91be9a64ed83513ea5950bf67f59d502ed18b7ef7c581db242a5191c8f65132d",
-      "bytes": 6511476,
-      "baseSha256": "bb90083ac8e9a66be6e894413abda9422867cca1279d7a06417c1481092f8cb9",
-      "baseBytes": 29418742
+      "url": "/downloads/spendtracker-1.3.76-from-79.stpatch",
+      "sha256": "759ddf8757d63ed8468cb89820c137cd8c7e3e07d7180471d4f96719bdf42dac",
+      "bytes": 6497596,
+      "baseSha256": "ba2641562b8b48de6d976a3beb4b524099cba070882170ce4927528065e00c1b",
+      "baseBytes": 29421710
     }
   ],
   "downloadPage": "/downloads/install.html"
