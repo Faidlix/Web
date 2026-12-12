@@ -1,3 +1,4 @@
+// 執行 node scripts/sync-plugins.mjs 同步 Blender 套件。來源見 data/plugin-sources.json，GitHub API 可使用 GITHUB_TOKEN。
 import { readFile, writeFile } from 'node:fs/promises';
 
 const dataPath = new URL('../data/plugins.json', import.meta.url);
@@ -21,43 +22,30 @@ async function getText(url) {
   return response.text();
 }
 
-async function latestCommit(repo) {
-  const payload = JSON.parse(await getText(`https://api.github.com/repos/${repo}/commits?per_page=1`));
-  const commit = payload[0];
-  return { date: commit.commit.author.date.slice(0, 10), changes: commit.commit.message.split('\n')[0] };
-}
-
+const indexes = new Map();
 for (const source of sources) {
-  const plugin = data.plugins.find((item) => item.id === source.id);
-  if (!plugin) continue;
-  try {
-    const rawUrl = `https://raw.githubusercontent.com/${source.repo}/main/${source.path}`;
-    const raw = await getText(rawUrl);
-    let version = plugin.version, download = plugin.download;
-    if (source.type === 'extension-index') {
-      const items = JSON.parse(raw).data;
-      const matching = source.pluginId ? items.filter((item) => item.id === source.pluginId) : items;
-      const item = matching.sort((a, b) => compareVersions(b.version, a.version))[0];
-      if (!item) throw new Error(`索引中找不到 ${source.pluginId || source.id}`);
-      version = item.version;
-      download = new URL(item.archive_url, rawUrl).href;
-    } else if (source.type === 'release-json') {
-      const release = JSON.parse(raw);
-      version = Array.isArray(release.version) ? release.version.join('.') : release.version;
-      download = release.download_url;
-    } else if (source.type === 'manifest') {
-      version = raw.match(/^version\s*=\s*"([^"]+)"/m)?.[1] || plugin.version;
-    }
-    if (compareVersions(version, plugin.version) > 0) {
-      const commit = await latestCommit(source.repo);
-      plugin.history.push({ version, date: commit.date, changes: commit.changes });
-      plugin.history.sort((a, b) => a.date.localeCompare(b.date) || compareVersions(a.version, b.version));
-      plugin.version = version;
-      plugin.download = download;
-    }
-  } catch (error) {
-    console.warn(`同步 ${source.id} 失敗：${error.message}`);
+  const plugin = data.plugins.find(item => item.id === source.id);
+  if (!plugin) throw new Error('未登錄外掛 ' + source.id);
+  const rawUrl = `https://raw.githubusercontent.com/${source.repo}/main/${source.path}`;
+  if (!indexes.has(rawUrl)) indexes.set(rawUrl, JSON.parse(await getText(rawUrl)).data);
+  const item = indexes.get(rawUrl).find(entry => entry.id === source.pluginId);
+  if (!item) throw new Error('索引缺少 ' + source.pluginId);
+  const download = new URL(item.archive_url, rawUrl);
+  const version = item.version;
+  const delta = compareVersions(version, plugin.version);
+  if (delta < 0) continue;
+  if (delta > 0) {
+    const path = download.pathname.split('/').slice(4).join('/');
+    const url = `https://api.github.com/repos/${source.repo}/commits?path=${encodeURIComponent(path)}&per_page=1`;
+    const [release] = JSON.parse(await getText(url));
+    if (!release) throw new Error('找不到發布紀錄 ' + path);
+    const date = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date(release.commit.committer.date));
+    const changes = release.commit.message.split('\n')[0];
+    plugin.history.push({ version, date, changes });
   }
+  plugin.version = version;
+  plugin.blender = item.blender_version_min.replace(/\.0$/, '');
+  plugin.download = download.href;
 }
 data.syncedAt = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
 await writeFile(dataPath, `${JSON.stringify(data, null, 2)}\n`, 'utf8');

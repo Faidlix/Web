@@ -29,6 +29,21 @@
           "changes": "集中全部更新至統一發布庫，並維持只更新已安裝套件。"
         },
         {
+          "version": "1.1.0",
+          "date": "2026-10-05",
+          "changes": "集中管理 Blender 外掛共通功能"
+        },
+        {
+          "version": "1.1.1",
+          "date": "2026-10-05",
+          "changes": "同步新外掛資訊到 Faidlix Manager"
+        },
+        {
+          "version": "1.1.2",
+          "date": "2026-10-05",
+          "changes": "統一側欄外掛版本標題"
+        },
+        {
           "version": "1.1.3",
           "date": "2026-10-05",
           "uiImpact": true,
@@ -41,18 +56,18 @@
         },
         {
           "version": "1.1.5",
-          "date": "2026-10-05",
+          "date": "2026-10-06",
           "changes": "修正全部更新來源判斷並加入防呆規則"
         },
         {
           "version": "1.1.6",
           "date": "2026-10-09",
-          "changes": "刷新 FBX ZipExporter 更新來源快取"
+          "changes": "新增批次關鍵影格工具的管理支援。"
         },
         {
           "version": "1.1.7",
           "date": "2026-10-15",
-          "changes": "Keep interior loop extrema horizontal without moving keys"
+          "changes": "同步更新動畫工具與 FBX 匯出工具的管理資訊。"
         }
       ]
     },
@@ -60,7 +75,7 @@
       "id": "bone-remap",
       "name": "骨架動畫重定向工具",
       "mark": "BR",
-      "version": "0.6.3",
+      "version": "0.6.22",
       "blender": "4.5",
       "summary": "批次匯入動畫檔並把動作重定向到主要骨架，支援映射、預覽、軸向校正與批次 Bake。",
       "features": [
@@ -71,7 +86,7 @@
       ],
       "repository": "https://github.com/Faidlix/BlenderAddons",
       "source": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/index.json",
-      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_bone_remap-0.6.3.zip",
+      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_bone_remap-0.6.22.zip",
       "history": [
         {
           "version": "0.1.0",
@@ -89,10 +104,115 @@
           "changes": "拆分預覽與播放，加入左右成組映射並對齊多動畫欄位。"
         },
         {
+          "version": "0.6.0",
+          "date": "2026-10-05",
+          "changes": "集中發布 Bone Remap 0.6.0"
+        },
+        {
+          "version": "0.6.1",
+          "date": "2026-10-05",
+          "changes": "修正 Bone Remap 配對骨自動軸向"
+        },
+        {
           "version": "0.6.3",
           "date": "2026-10-05",
           "uiImpact": true,
           "changes": "側邊欄標題改為左側外掛名稱、右側目前版本。"
+        },
+        {
+          "version": "0.6.4",
+          "date": "2026-10-05",
+          "changes": "完成骨架映射與 IK 批次修正"
+        },
+        {
+          "version": "0.6.5",
+          "date": "2026-10-05",
+          "changes": "完成骨架預覽與軸向重定向"
+        },
+        {
+          "version": "0.6.6",
+          "date": "2026-10-05",
+          "changes": "修正骨架對位與IK控制並發布0.6.6"
+        },
+        {
+          "version": "0.6.7",
+          "date": "2026-10-06",
+          "changes": "改進骨架預覽IK與可拖曳清單並發布0.6.7"
+        },
+        {
+          "version": "0.6.8",
+          "date": "2026-10-07",
+          "changes": "發布 Bone Remap 0.6.8 並記錄介面與 IK 驗證"
+        },
+        {
+          "version": "0.6.9",
+          "date": "2026-10-07",
+          "changes": "Release Faidlix Bone Remap 0.6.9"
+        },
+        {
+          "version": "0.6.10",
+          "date": "2026-10-07",
+          "changes": "Fix Bone Remap IK sidebar and target action playback"
+        },
+        {
+          "version": "0.6.11",
+          "date": "2026-10-07",
+          "changes": "Fix Bone Remap preview order and resumable batch retarget"
+        },
+        {
+          "version": "0.6.12",
+          "date": "2026-10-07",
+          "changes": "校正 Bone Remap 左右 IK Pole 角度"
+        },
+        {
+          "version": "0.6.13",
+          "date": "2026-10-08",
+          "changes": "Fix mirrored IK controls and hierarchy in Bone Remap 0.6.13"
+        },
+        {
+          "version": "0.6.14",
+          "date": "2026-10-08",
+          "changes": "Release Bone Remap 0.6.14 for character 1008"
+        },
+        {
+          "version": "0.6.15",
+          "date": "2026-10-08",
+          "changes": "Release Bone Remap 0.6.15 action naming and cleanup"
+        },
+        {
+          "version": "0.6.16",
+          "date": "2026-10-08",
+          "changes": "Bone Remap 0.6.16 沿用目標既有 IK"
+        },
+        {
+          "version": "0.6.17",
+          "date": "2026-10-08",
+          "changes": "Release Bone Remap 0.6.17 IK editing and source transfer"
+        },
+        {
+          "version": "0.6.18",
+          "date": "2026-10-09",
+          "changes": "Release Bone Remap 0.6.18 Z forward and disconnected IK fallback"
+        },
+        {
+          "version": "0.6.19",
+          "date": "2026-10-10",
+          "changes": "修正鏡像筆直骨鏈的 IK Pole 角度"
+        },
+        {
+          "version": "0.6.20",
+          "date": "2026-11-19",
+          "changes": "新增骨架控制清單與 Twist 約束工具"
+        },
+        {
+          "version": "0.6.21",
+          "date": "2026-11-20",
+          "changes": "改善骨架控制清單與既有約束編輯"
+        },
+        {
+          "version": "0.6.22",
+          "date": "2026-11-20",
+          "changes": "讓既有 IK 切換至控制器設定"
         }
       ]
     },
@@ -129,19 +249,24 @@
           "changes": "修正摺疊更新、模式圖示重疊與更新完成狀態。"
         },
         {
-          "version": "0.2.16",
-          "date": "2026-10-04",
-          "changes": "補充 IK 清單與 Shape 待辦"
-        },
-        {
           "version": "0.2.14",
           "date": "2026-10-05",
           "changes": "搬移至集中發布庫並補上統一套件說明。"
         },
         {
+          "version": "0.2.15",
+          "date": "2026-10-05",
+          "changes": "移除 Outliner 舊全部更新面板"
+        },
+        {
+          "version": "0.2.16",
+          "date": "2026-10-04",
+          "changes": "補充 IK 清單與 Shape 待辦"
+        },
+        {
           "version": "0.2.17",
           "date": "2026-10-05",
-          "changes": "簡化全部更新頂端控制列"
+          "changes": "修正 Outliner 覆蓋層完全消失"
         }
       ]
     },
@@ -149,7 +274,7 @@
       "id": "weight",
       "name": "頂點權重鏡像工具",
       "mark": "WT",
-      "version": "1.2.0",
+      "version": "1.3.6",
       "blender": "5.2",
       "summary": "依左右命名規則鏡像或交換選取頂點的權重，並以 Smart Match 處理不同拓撲。",
       "features": [
@@ -158,9 +283,9 @@
         "Smart Match",
         "鎖定群組保護"
       ],
-      "repository": "https://github.com/Faidlix/BlanderWeightMirror",
-      "source": "https://raw.githubusercontent.com/Faidlix/BlanderWeightMirror/main/repository/index.json",
-      "download": "https://raw.githubusercontent.com/Faidlix/BlanderWeightMirror/main/repository/Faidlix_Weight-1.2.0-release.zip",
+      "repository": "https://github.com/Faidlix/BlenderAddons",
+      "source": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/index.json",
+      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_weight-1.3.6.zip",
       "history": [
         {
           "version": "1.0.0",
@@ -176,6 +301,41 @@
           "version": "1.2.0",
           "date": "2026-10-03",
           "changes": "加入 Smart Match、反向交換與免重啟線上更新。"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-10-04",
+          "changes": "搬移 Weight 至集中發布庫"
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-10-11",
+          "changes": "修正 Weight 智慧鏡射一對一配對"
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-10-11",
+          "changes": "修正 Weight 重複 Repository 判斷"
+        },
+        {
+          "version": "1.3.3",
+          "date": "2026-11-15",
+          "changes": "新增 Parent 選單目標名稱"
+        },
+        {
+          "version": "1.3.4",
+          "date": "2026-11-16",
+          "changes": "修正 Parent 快捷鍵優先順序"
+        },
+        {
+          "version": "1.3.5",
+          "date": "2026-11-16",
+          "changes": "支援 Weight 無重啟線上更新"
+        },
+        {
+          "version": "1.3.6",
+          "date": "2026-11-16",
+          "changes": "修正 Parent 動態視窗標題"
         }
       ]
     },
@@ -183,7 +343,7 @@
       "id": "bakemap",
       "name": "材質貼圖烘焙工具",
       "mark": "BM",
-      "version": "2.3.11",
+      "version": "2.3.34",
       "blender": "5.2",
       "summary": "將參考模型的材質資訊烘焙到目標模型，支援多材質、單一圖集與背景烘焙工作流。",
       "features": [
@@ -194,7 +354,7 @@
       ],
       "repository": "https://github.com/Faidlix/BlenderAddons",
       "source": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/index.json",
-      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_bakemap-2.3.11.zip",
+      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_bakemap-2.3.34.zip",
       "history": [
         {
           "version": "1.0.0",
@@ -212,10 +372,135 @@
           "changes": "提高線上更新穩定性、強化安全檢查並預設收合面板。"
         },
         {
+          "version": "2.3.9",
+          "date": "2026-10-04",
+          "changes": "搬移 BakeMap 至集中發布庫"
+        },
+        {
+          "version": "2.3.10",
+          "date": "2026-10-05",
+          "changes": "側邊欄顯示外掛版本"
+        },
+        {
           "version": "2.3.11",
           "date": "2026-10-05",
           "uiImpact": true,
           "changes": "側邊欄標題改為左側外掛名稱、右側目前版本。"
+        },
+        {
+          "version": "2.3.12",
+          "date": "2026-11-13",
+          "changes": "新增 UV 材質貼圖切換並自動退出編輯模式"
+        },
+        {
+          "version": "2.3.13",
+          "date": "2026-11-13",
+          "changes": "修正 UV Editor 材質貼圖選單顯示"
+        },
+        {
+          "version": "2.3.14",
+          "date": "2026-11-14",
+          "changes": "新增 UV 對應顯示與最近合併"
+        },
+        {
+          "version": "2.3.15",
+          "date": "2026-11-14",
+          "changes": "修正 UV 接縫藍色描邊與合併目標"
+        },
+        {
+          "version": "2.3.16",
+          "date": "2026-11-14",
+          "changes": "修正 UV 選取模式描邊與重繪效能"
+        },
+        {
+          "version": "2.3.17",
+          "date": "2026-11-14",
+          "changes": "修正 Y 分離後的 UV 接縫快取"
+        },
+        {
+          "version": "2.3.18",
+          "date": "2026-11-14",
+          "changes": "修正 UV 面拖曳與描邊重繪"
+        },
+        {
+          "version": "2.3.19",
+          "date": "2026-11-14",
+          "changes": "UV 島貼合時自動翻轉同側接縫"
+        },
+        {
+          "version": "2.3.20",
+          "date": "2026-11-14",
+          "changes": "新增三種依既有 UV 島重拆的選項"
+        },
+        {
+          "version": "2.3.21",
+          "date": "2026-11-14",
+          "changes": "成對排列 UV 重拆選項並保留島位置"
+        },
+        {
+          "version": "2.3.22",
+          "date": "2026-11-14",
+          "changes": "保留 UV 島大小與方向並支援面模式貼合"
+        },
+        {
+          "version": "2.3.23",
+          "date": "2026-11-14",
+          "changes": "面模式支援相鄰雙邊 UV 貼合"
+        },
+        {
+          "version": "2.3.24",
+          "date": "2026-11-14",
+          "changes": "UV 島重拆補黏既有接縫的相鄰邊"
+        },
+        {
+          "version": "2.3.25",
+          "date": "2026-11-14",
+          "changes": "新增 ByIsland 補黏輪數控制"
+        },
+        {
+          "version": "2.3.26",
+          "date": "2026-11-14",
+          "changes": "ByIsland 改用原生操作調整面板"
+        },
+        {
+          "version": "2.3.27",
+          "date": "2026-11-14",
+          "changes": "修正面模式無法貼合同島 UV 切口"
+        },
+        {
+          "version": "2.3.28",
+          "date": "2026-11-14",
+          "changes": "同島 UV 貼合保留選取面的形狀"
+        },
+        {
+          "version": "2.3.29",
+          "date": "2026-11-14",
+          "changes": "修正 Merge Self 撕開已相連 UV"
+        },
+        {
+          "version": "2.3.30",
+          "date": "2026-11-14",
+          "changes": "修正 ByIsland 全選時漏黏同島切口"
+        },
+        {
+          "version": "2.3.31",
+          "date": "2026-11-15",
+          "changes": "保留 Conformal ByIsland 原生重拆形狀"
+        },
+        {
+          "version": "2.3.32",
+          "date": "2026-11-15",
+          "changes": "統一 ByIsland 依既有 UV 連接重拆"
+        },
+        {
+          "version": "2.3.33",
+          "date": "2026-11-15",
+          "changes": "新增 UV Pin 與重疊面顏色提示"
+        },
+        {
+          "version": "2.3.34",
+          "date": "2026-11-15",
+          "changes": "修正多材質目標合烘只更新一個材質槽"
         }
       ]
     },
@@ -224,7 +509,7 @@
       "name": "FBX 與貼圖封裝工具",
       "mark": "FZ",
       "version": "1.8.10",
-      "blender": "4.2",
+      "blender": "5.2",
       "summary": "只匯出目前選取模型，並把實際連接到材質輸出的貼圖與 FBX 一起封裝成 ZIP。",
       "features": [
         "選取物件",
@@ -234,7 +519,7 @@
       ],
       "repository": "https://github.com/Faidlix/BlenderAddons",
       "source": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/index.json",
-      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_fbx_zip_exporter-1.7.2.zip",
+      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_fbx_zip_exporter-1.8.10.zip",
       "history": [
         {
           "version": "1.5.1",
@@ -252,6 +537,11 @@
           "changes": "搬移至 BlenderAddons 集中發布庫。"
         },
         {
+          "version": "1.7.1",
+          "date": "2026-10-05",
+          "changes": "側邊欄顯示外掛版本"
+        },
+        {
           "version": "1.7.2",
           "date": "2026-10-05",
           "uiImpact": true,
@@ -260,7 +550,17 @@
         {
           "version": "1.7.3",
           "date": "2026-10-08",
-          "changes": "Record Bone Remap 0.6.17 remote and formal install verification"
+          "changes": "修正 FBX ZipExporter 版本顯示錯誤"
+        },
+        {
+          "version": "1.8.0",
+          "date": "2026-10-09",
+          "changes": "新增 FBX Action 與貼圖打包選擇"
+        },
+        {
+          "version": "1.8.1",
+          "date": "2026-10-09",
+          "changes": "修正多 Action 匯出與失敗還原"
         },
         {
           "version": "1.8.2",
@@ -270,7 +570,7 @@
         {
           "version": "1.8.3",
           "date": "2026-10-09",
-          "changes": "Fix rest-aware Action mirroring and inline unified rotation conversion"
+          "changes": "保留 Unity Clip 精確 Action 名稱"
         },
         {
           "version": "1.8.4",
@@ -278,9 +578,14 @@
           "changes": "修正 Action Slot 清單遺漏"
         },
         {
-          "version": "1.8.6",
+          "version": "1.8.5",
           "date": "2026-10-10",
-          "changes": "修正 Weight 重複 Repository 判斷"
+          "changes": "區分多骨架 Action 並新增材質改名"
+        },
+        {
+          "version": "1.8.6",
+          "date": "2026-10-11",
+          "changes": "Add FBX ZIP export progress"
         },
         {
           "version": "1.8.7",
@@ -288,14 +593,19 @@
           "changes": "Add Unity loop settings to FBX ZIP"
         },
         {
+          "version": "1.8.8",
+          "date": "2026-10-15",
+          "changes": "Simplify Unity loop controls"
+        },
+        {
           "version": "1.8.9",
           "date": "2026-10-15",
-          "changes": "Keep interior loop extrema horizontal without moving keys"
+          "changes": "Add Action Editor loop toggles and persist loop settings in FBX ZIP"
         },
         {
           "version": "1.8.10",
           "date": "2026-10-17",
-          "changes": "新增時間軸與攝影表右鍵調整動作幅度"
+          "changes": "修正 Action 循環設定同步與匯出"
         }
       ]
     },
@@ -371,6 +681,21 @@
           "changes": "完善圖片欄、材質替換、更新安全性並預設收合面板。"
         },
         {
+          "version": "1.5.5",
+          "date": "2026-10-05",
+          "changes": "搬移 Texture Marge 至集中發布庫"
+        },
+        {
+          "version": "1.5.6",
+          "date": "2026-10-05",
+          "changes": "移除 Texture Marge 舊全部更新面板"
+        },
+        {
+          "version": "1.5.7",
+          "date": "2026-10-05",
+          "changes": "側邊欄顯示外掛版本"
+        },
+        {
           "version": "1.5.8",
           "date": "2026-10-05",
           "uiImpact": true,
@@ -400,6 +725,239 @@
           "changes": "加入 Topbar 語言切換、翻譯旗標保存與還原。"
         }
       ]
+    },
+    {
+      "id": "preferences",
+      "name": "偏好設定與繁中切換工具",
+      "mark": "PF",
+      "summary": "保存常用介面設定，切換繁體中文。",
+      "features": [
+        "偏好設定",
+        "語言切換"
+      ],
+      "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-10-05",
+          "changes": "保存常用介面設定，切換繁體中文。"
+        }
+      ],
+      "version": "1.1.0",
+      "blender": "5.1",
+      "repository": "https://github.com/Faidlix/BlenderAddons",
+      "source": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/index.json",
+      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/blander_peferance-1.1.0.zip"
+    },
+    {
+      "id": "live-paint",
+      "name": "UV 繪色與拓撲重投影工具",
+      "mark": "LP",
+      "summary": "在 UV4 上繪色，修改網格後重新投影材質，也能以筆刷製作浮雕。",
+      "features": [
+        "UV4",
+        "重投影",
+        "浮雕筆刷"
+      ],
+      "history": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-12",
+          "changes": "發布 Faidlix Live Paint 0.1.0，加入 UV4 繪色、拓撲重投影與浮雕筆刷"
+        }
+      ],
+      "version": "0.1.0",
+      "blender": "5.2",
+      "repository": "https://github.com/Faidlix/BlenderAddons",
+      "source": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/index.json",
+      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_live_paint-0.1.0.zip"
+    },
+    {
+      "id": "batch-key",
+      "name": "骨架動畫關鍵影格批次整理工具",
+      "mark": "BK",
+      "summary": "選取骨頭後，跨多個 Action 清理、刪除或精簡關鍵影格。",
+      "features": [
+        "Action 清單",
+        "批次精簡",
+        "姿勢調整"
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-10-09",
+          "changes": "Add Faidlix_BatchCleanKey for selected-bone batch Action processing"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-10-09",
+          "changes": "Add scrolling bone and Action controls with cancellable batch progress"
+        },
+        {
+          "version": "1.1.1",
+          "date": "2026-10-09",
+          "changes": "Handle curve processing without a 3D View context"
+        },
+        {
+          "version": "1.1.2",
+          "date": "2026-10-09",
+          "changes": "Initialize Action browser when upgrading preserved UI state"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-10-09",
+          "changes": "Add rotation key conversion, Action editing and seamless loops"
+        },
+        {
+          "version": "1.2.1",
+          "date": "2026-10-09",
+          "changes": "Fix cancellation of large Action batches and partial writes"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-10-09",
+          "changes": "Add Action composition editor and unified batch tools"
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-10-09",
+          "changes": "Fix rest-aware Action mirroring and inline unified rotation conversion"
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-10-10",
+          "changes": "Preserve rotation key times with Bezier and enforce integer frame settings"
+        },
+        {
+          "version": "1.3.3",
+          "date": "2026-10-10",
+          "changes": "Add keyed-channel-only Action mirroring option"
+        },
+        {
+          "version": "1.3.4",
+          "date": "2026-10-10",
+          "changes": "Preserve per-curve key times and use Bezier for mirrored Actions"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-10-10",
+          "changes": "Add rig-scoped Action browser, reverse playback, copy targets and boundary keys"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2026-10-10",
+          "changes": "Fix all-bone boundary keys and sparse Action loops"
+        },
+        {
+          "version": "1.4.2",
+          "date": "2026-10-11",
+          "changes": "Use selected rig slot for Action boundary ranges"
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-10-13",
+          "changes": "Add persistent selected-key pose adjustment mode"
+        },
+        {
+          "version": "1.5.1",
+          "date": "2026-10-13",
+          "changes": "Fix sparse parent pose offsets and add viewport adjustment toolbar"
+        },
+        {
+          "version": "1.5.2",
+          "date": "2026-10-13",
+          "changes": "Simplify live action adjustment toolbar and direct root bone selection"
+        },
+        {
+          "version": "1.5.3",
+          "date": "2026-10-13",
+          "changes": "Use compact two-row action adjustment toolbar with mode tooltips"
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-10-14",
+          "changes": "Improve multi-frame pose editing, rotation feedback and Action management"
+        },
+        {
+          "version": "1.6.1",
+          "date": "2026-10-14",
+          "changes": "Simplify copy Action and one-click IK choice popups"
+        },
+        {
+          "version": "1.6.2",
+          "date": "2026-10-14",
+          "changes": "Keep IK choice dialog open until an explicit fresh click"
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-10-15",
+          "changes": "Add Action Editor loop toggles and persist loop settings in FBX ZIP"
+        },
+        {
+          "version": "1.7.1",
+          "date": "2026-10-15",
+          "changes": "Follow selected armature and enter Pose Mode in Action Editor"
+        },
+        {
+          "version": "1.7.2",
+          "date": "2026-10-15",
+          "changes": "Use native Vector handles for same-direction loop seams"
+        },
+        {
+          "version": "1.7.3",
+          "date": "2026-10-15",
+          "changes": "Keep interior loop extrema horizontal without moving keys"
+        },
+        {
+          "version": "1.8.0",
+          "date": "2026-10-17",
+          "changes": "Add Pose rotation key alignment against shared previous or next reference"
+        },
+        {
+          "version": "1.8.1",
+          "date": "2026-10-17",
+          "changes": "Add multi-bone fixed pose from first or last selected key"
+        },
+        {
+          "version": "1.8.2",
+          "date": "2026-10-17",
+          "changes": "Expose pose key tools in animation editor context menus"
+        },
+        {
+          "version": "1.8.3",
+          "date": "2026-10-17",
+          "changes": "Dismiss pose tool choice menus immediately after selection"
+        },
+        {
+          "version": "1.8.4",
+          "date": "2026-10-17",
+          "changes": "簡化翻轉選單為點選即建立副本"
+        },
+        {
+          "version": "1.8.5",
+          "date": "2026-10-17",
+          "changes": "修正多影格同步調整空操作紀錄與例外後無法重開"
+        },
+        {
+          "version": "1.8.6",
+          "date": "2026-10-17",
+          "changes": "新增時間軸與攝影表右鍵調整動作幅度"
+        },
+        {
+          "version": "1.8.7",
+          "date": "2026-10-17",
+          "changes": "新增物件吸附到母物件位置"
+        },
+        {
+          "version": "1.8.8",
+          "date": "2026-11-20",
+          "changes": "新增 Action 清單開關與可復原的全部刪除"
+        }
+      ],
+      "version": "1.8.8",
+      "blender": "5.2",
+      "repository": "https://github.com/Faidlix/BlenderAddons",
+      "source": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/index.json",
+      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_batch_clean_key-1.8.8.zip"
     }
   ]
 }

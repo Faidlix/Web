@@ -1,10 +1,79 @@
 [
-  {"id":"bone-remap","type":"extension-index","repo":"Faidlix/BlanderBoneRemap","path":"repository/index.json"},
-  {"id":"outliner","type":"extension-index","repo":"Faidlix/BlenderAddons","path":"repository/index.json","pluginId":"faidlix_outliner"},
-  {"id":"weight","type":"extension-index","repo":"Faidlix/BlanderWeightMirror","path":"repository/index.json"},
-  {"id":"bakemap","type":"extension-index","repo":"Faidlix/BlanderBakemaps","path":"repository/index.json"},
-  {"id":"fbxzip","type":"manifest","repo":"Faidlix/BlenderAddons","path":"addons/Faidlix_FBXZip/blender_manifest.toml"},
-  {"id":"paint","type":"extension-index","repo":"Faidlix/BlenderAddons","path":"repository/index.json","pluginId":"faidlix_paint"},
-  {"id":"texture-marge","type":"manifest","repo":"Faidlix/BlenderAddons","path":"addons/Faidlix_TextureMarge/blender_manifest.toml"},
-  {"id":"manager","type":"extension-index","repo":"Faidlix/BlenderAddons","path":"repository/index.json","pluginId":"faidlix_manager"}
+  {
+    "id": "preferences",
+    "type": "extension-index",
+    "repo": "Faidlix/BlenderAddons",
+    "path": "repository/index.json",
+    "pluginId": "blander_peferance"
+  },
+  {
+    "id": "texture-marge",
+    "type": "extension-index",
+    "repo": "Faidlix/BlenderAddons",
+    "path": "repository/index.json",
+    "pluginId": "blander_texture_marge"
+  },
+  {
+    "id": "bakemap",
+    "type": "extension-index",
+    "repo": "Faidlix/BlenderAddons",
+    "path": "repository/index.json",
+    "pluginId": "faidlix_bakemap"
+  },
+  {
+    "id": "bone-remap",
+    "type": "extension-index",
+    "repo": "Faidlix/BlenderAddons",
+    "path": "repository/index.json",
+    "pluginId": "faidlix_bone_remap"
+  },
+  {
+    "id": "fbxzip",
+    "type": "extension-index",
+    "repo": "Faidlix/BlenderAddons",
+    "path": "repository/index.json",
+    "pluginId": "faidlix_fbx_zip_exporter"
+  },
+  {
+    "id": "outliner",
+    "type": "extension-index",
+    "repo": "Faidlix/BlenderAddons",
+    "path": "repository/index.json",
+    "pluginId": "faidlix_outliner"
+  },
+  {
+    "id": "live-paint",
+    "type": "extension-index",
+    "repo": "Faidlix/BlenderAddons",
+    "path": "repository/index.json",
+    "pluginId": "faidlix_live_paint"
+  },
+  {
+    "id": "paint",
+    "type": "extension-index",
+    "repo": "Faidlix/BlenderAddons",
+    "path": "repository/index.json",
+    "pluginId": "faidlix_paint"
+  },
+  {
+    "id": "weight",
+    "type": "extension-index",
+    "repo": "Faidlix/BlenderAddons",
+    "path": "repository/index.json",
+    "pluginId": "faidlix_weight"
+  },
+  {
+    "id": "batch-key",
+    "type": "extension-index",
+    "repo": "Faidlix/BlenderAddons",
+    "path": "repository/index.json",
+    "pluginId": "faidlix_batch_clean_key"
+  },
+  {
+    "id": "manager",
+    "type": "extension-index",
+    "repo": "Faidlix/BlenderAddons",
+    "path": "repository/index.json",
+    "pluginId": "faidlix_manager"
+  }
 ]
