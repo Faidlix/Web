@@ -1,4 +1,4 @@
-const cacheName = "faidlix-portfolio-2.2";
+const cacheName = "faidlix-portfolio-2.3";
 const contentToCache = [
     "index.html",
     "tools.html",
@@ -6,8 +6,8 @@ const contentToCache = [
     "ux.html",
     "services.html",
     "play.html",
-    "assets/site.css?v=13",
-    "assets/site.js?v=13",
+    "assets/site.css?v=14",
+    "assets/site.js?v=14",
     "assets/plugins.js?v=13",
     "assets/play.js?v=13",
     "assets/ux-history.js?v=13",
