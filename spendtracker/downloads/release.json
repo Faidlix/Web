@@ -1,23 +1,23 @@
 {
-  "version": "1.3.76",
-  "versionCode": 80,
-  "date": "2026-12-11",
-  "url": "/downloads/spendtracker-1.3.76-arm64.apk",
-  "sha256": "61df62474f1ece9f2a8facede1a0c4ab86e6221095af85fbaddd15769788d23c",
-  "bytes": 29425318,
+  "version": "1.3.77",
+  "versionCode": 81,
+  "date": "2026-12-12",
+  "url": "/downloads/spendtracker-1.3.77-arm64.apk",
+  "sha256": "821b20c0d06d16d4808dc24136eb00b13aa922e3659510a0cdc20fee8938a751",
+  "bytes": 29426062,
   "notes": [
-    "Google 關聯視窗可刷新日期與時段，修改時間後儲存會同步到原 Google 紀錄",
-    "已關聯標示固定換行；解除後可直接刪除本機紀錄，取消刪除返回編輯"
+    "刷新 Google 日曆後直接儲存只更新帳本，手動調整時間才同步 Google",
+    "移動全天事件時保留全天格式與原本天數"
   ],
   "patches": [
     {
-      "fromVersionCode": 79,
+      "fromVersionCode": 80,
       "format": "stpatch-v1",
-      "url": "/downloads/spendtracker-1.3.76-from-79.stpatch",
-      "sha256": "759ddf8757d63ed8468cb89820c137cd8c7e3e07d7180471d4f96719bdf42dac",
-      "bytes": 6497596,
-      "baseSha256": "ba2641562b8b48de6d976a3beb4b524099cba070882170ce4927528065e00c1b",
-      "baseBytes": 29421710
+      "url": "/downloads/spendtracker-1.3.77-from-80.stpatch",
+      "sha256": "61ba88d2aadbda699cd19abb7f882b087333c087e1a437db0db036e3c3113c10",
+      "bytes": 6403722,
+      "baseSha256": "61df62474f1ece9f2a8facede1a0c4ab86e6221095af85fbaddd15769788d23c",
+      "baseBytes": 29425318
     }
   ],
   "downloadPage": "/downloads/install.html"
