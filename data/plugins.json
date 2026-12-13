@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12",
+  "syncedAt": "2026-12-13",
   "plugins": [
     {
       "id": "manager",
@@ -763,13 +763,18 @@
           "version": "0.1.0",
           "date": "2026-12-12",
           "changes": "發布 Faidlix Live Paint 0.1.0，加入 UV4 繪色、拓撲重投影與浮雕筆刷"
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-12-12",
+          "changes": "修正 Live Paint 0.1.1 未套用 Remesh 變白，加入獨立預覽與漏色修補"
         }
       ],
-      "version": "0.1.0",
+      "version": "0.1.1",
       "blender": "5.2",
       "repository": "https://github.com/Faidlix/BlenderAddons",
       "source": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/index.json",
-      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_live_paint-0.1.0.zip"
+      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_live_paint-0.1.1.zip"
     },
     {
       "id": "batch-key",
