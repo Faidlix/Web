@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-16",
+  "syncedAt": "2026-12-17",
   "plugins": [
     {
       "id": "manager",
@@ -343,7 +343,7 @@
       "id": "bakemap",
       "name": "材質貼圖烘焙工具",
       "mark": "BM",
-      "version": "2.3.34",
+      "version": "2.3.35",
       "blender": "5.2",
       "summary": "將參考模型的材質資訊烘焙到目標模型，支援多材質、單一圖集與背景烘焙工作流。",
       "features": [
@@ -354,7 +354,7 @@
       ],
       "repository": "https://github.com/Faidlix/BlenderAddons",
       "source": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/index.json",
-      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_bakemap-2.3.34.zip",
+      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_bakemap-2.3.35.zip",
       "history": [
         {
           "version": "1.0.0",
@@ -501,6 +501,11 @@
           "version": "2.3.34",
           "date": "2026-11-15",
           "changes": "修正多材質目標合烘只更新一個材質槽"
+        },
+        {
+          "version": "2.3.35",
+          "date": "2026-12-16",
+          "changes": "新增 Roughness 合併至 Diffuse Alpha"
         }
       ]
     },
@@ -508,7 +513,7 @@
       "id": "fbxzip",
       "name": "FBX 與貼圖封裝工具",
       "mark": "FZ",
-      "version": "1.8.10",
+      "version": "1.8.11",
       "blender": "5.2",
       "summary": "只匯出目前選取模型，並把實際連接到材質輸出的貼圖與 FBX 一起封裝成 ZIP。",
       "features": [
@@ -519,7 +524,7 @@
       ],
       "repository": "https://github.com/Faidlix/BlenderAddons",
       "source": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/index.json",
-      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_fbx_zip_exporter-1.8.10.zip",
+      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_fbx_zip_exporter-1.8.11.zip",
       "history": [
         {
           "version": "1.5.1",
@@ -606,6 +611,11 @@
           "version": "1.8.10",
           "date": "2026-10-17",
           "changes": "修正 Action 循環設定同步與匯出"
+        },
+        {
+          "version": "1.8.11",
+          "date": "2026-12-16",
+          "changes": "匯出前封裝貼圖並改用互斥勾選框"
         }
       ]
     },
