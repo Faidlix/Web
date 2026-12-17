@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-17",
+  "syncedAt": "2026-12-18",
   "plugins": [
     {
       "id": "manager",
@@ -513,7 +513,7 @@
       "id": "fbxzip",
       "name": "FBX 與貼圖封裝工具",
       "mark": "FZ",
-      "version": "1.8.11",
+      "version": "1.8.14",
       "blender": "5.2",
       "summary": "只匯出目前選取模型，並把實際連接到材質輸出的貼圖與 FBX 一起封裝成 ZIP。",
       "features": [
@@ -524,7 +524,7 @@
       ],
       "repository": "https://github.com/Faidlix/BlenderAddons",
       "source": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/index.json",
-      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_fbx_zip_exporter-1.8.11.zip",
+      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_fbx_zip_exporter-1.8.14.zip",
       "history": [
         {
           "version": "1.5.1",
@@ -616,6 +616,11 @@
           "version": "1.8.11",
           "date": "2026-12-16",
           "changes": "匯出前封裝貼圖並改用互斥勾選框"
+        },
+        {
+          "version": "1.8.14",
+          "date": "2026-12-17",
+          "changes": "將匯出設定分組並加入獨立收合"
         }
       ]
     },
