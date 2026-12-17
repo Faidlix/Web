@@ -343,7 +343,7 @@
       "id": "bakemap",
       "name": "材質貼圖烘焙工具",
       "mark": "BM",
-      "version": "2.3.35",
+      "version": "2.3.37",
       "blender": "5.2",
       "summary": "將參考模型的材質資訊烘焙到目標模型，支援多材質、單一圖集與背景烘焙工作流。",
       "features": [
@@ -354,7 +354,7 @@
       ],
       "repository": "https://github.com/Faidlix/BlenderAddons",
       "source": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/index.json",
-      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_bakemap-2.3.35.zip",
+      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_bakemap-2.3.37.zip",
       "history": [
         {
           "version": "1.0.0",
@@ -506,6 +506,11 @@
           "version": "2.3.35",
           "date": "2026-12-16",
           "changes": "新增 Roughness 合併至 Diffuse Alpha"
+        },
+        {
+          "version": "2.3.37",
+          "date": "2026-12-18",
+          "changes": "重烘貼圖改用懸停預覽選單"
         }
       ]
     },
