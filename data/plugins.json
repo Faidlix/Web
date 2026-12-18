@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18",
+  "syncedAt": "2026-12-19",
   "plugins": [
     {
       "id": "manager",
@@ -343,7 +343,7 @@
       "id": "bakemap",
       "name": "材質貼圖烘焙工具",
       "mark": "BM",
-      "version": "2.3.37",
+      "version": "2.3.38",
       "blender": "5.2",
       "summary": "將參考模型的材質資訊烘焙到目標模型，支援多材質、單一圖集與背景烘焙工作流。",
       "features": [
@@ -354,7 +354,7 @@
       ],
       "repository": "https://github.com/Faidlix/BlenderAddons",
       "source": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/index.json",
-      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_bakemap-2.3.37.zip",
+      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_bakemap-2.3.38.zip",
       "history": [
         {
           "version": "1.0.0",
@@ -511,6 +511,11 @@
           "version": "2.3.37",
           "date": "2026-12-18",
           "changes": "重烘貼圖改用懸停預覽選單"
+        },
+        {
+          "version": "2.3.38",
+          "date": "2026-12-18",
+          "changes": "重烘縮圖改為側欄展開並對齊勾選框"
         }
       ]
     },
@@ -518,7 +523,7 @@
       "id": "fbxzip",
       "name": "FBX 與貼圖封裝工具",
       "mark": "FZ",
-      "version": "1.8.14",
+      "version": "1.8.15",
       "blender": "5.2",
       "summary": "只匯出目前選取模型，並把實際連接到材質輸出的貼圖與 FBX 一起封裝成 ZIP。",
       "features": [
@@ -529,7 +534,7 @@
       ],
       "repository": "https://github.com/Faidlix/BlenderAddons",
       "source": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/index.json",
-      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_fbx_zip_exporter-1.8.14.zip",
+      "download": "https://raw.githubusercontent.com/Faidlix/BlenderAddons/main/repository/faidlix_fbx_zip_exporter-1.8.15.zip",
       "history": [
         {
           "version": "1.5.1",
@@ -626,6 +631,11 @@
           "version": "1.8.14",
           "date": "2026-12-17",
           "changes": "將匯出設定分組並加入獨立收合"
+        },
+        {
+          "version": "1.8.15",
+          "date": "2026-12-18",
+          "changes": "預設不限物件類型並自動略過無動畫模型"
         }
       ]
     },
