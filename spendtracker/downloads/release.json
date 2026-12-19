@@ -1,23 +1,23 @@
 {
-  "version": "1.3.78",
-  "versionCode": 82,
-  "date": "2026-12-13",
-  "url": "/downloads/spendtracker-1.3.78-arm64.apk",
-  "sha256": "49e3103f6a3951d0a8c4ed142fc010990af337f535cf5c4e8166ca377b01c8be",
-  "bytes": 29426066,
+  "version": "1.3.79",
+  "versionCode": 83,
+  "date": "2026-12-19",
+  "url": "/downloads/spendtracker-1.3.79-arm64.apk",
+  "sha256": "b4930dc88bf0b42dbe6b71f9bfb9b639eb231ad84f9cc385d5a6e4d76532c585",
+  "bytes": 29426174,
   "notes": [
-    "小鍵盤底列調整為清除、0、退格與加號",
-    "運算按鍵順序調整，數字依 789、456、123 排列"
+    "收入與支出各自記住上次選擇的分類，切換時自動恢復",
+    "不分類選項也會分別記住"
   ],
   "patches": [
     {
-      "fromVersionCode": 81,
+      "fromVersionCode": 82,
       "format": "stpatch-v1",
-      "url": "/downloads/spendtracker-1.3.78-from-81.stpatch",
-      "sha256": "913ae7c1e3ed62d2e5eb985d38eb005e6a4b7b7019c0a17392ec1f8a7929e08d",
-      "bytes": 4408873,
-      "baseSha256": "821b20c0d06d16d4808dc24136eb00b13aa922e3659510a0cdc20fee8938a751",
-      "baseBytes": 29426062
+      "url": "/downloads/spendtracker-1.3.79-from-82.stpatch",
+      "sha256": "78f666689ffbb4e7f97e1b91c2ae5c24fa610d0e14f6e0267474881dde069752",
+      "bytes": 4987928,
+      "baseSha256": "49e3103f6a3951d0a8c4ed142fc010990af337f535cf5c4e8166ca377b01c8be",
+      "baseBytes": 29426066
     }
   ],
   "downloadPage": "/downloads/install.html"
