@@ -1,23 +1,25 @@
 {
-  "version": "1.3.79",
-  "versionCode": 83,
-  "date": "2026-12-19",
-  "url": "/downloads/spendtracker-1.3.79-arm64.apk",
-  "sha256": "b4930dc88bf0b42dbe6b71f9bfb9b639eb231ad84f9cc385d5a6e4d76532c585",
-  "bytes": 29426174,
+  "version": "1.3.80",
+  "versionCode": 84,
+  "date": "2026-12-29",
+  "url": "/downloads/spendtracker-1.3.80-arm64.apk",
+  "sha256": "1ab2003eeacd31c55eee0e5c8b4975727a6351a0e49b6317012f2a2b56f80ab9",
+  "bytes": 29429054,
   "notes": [
-    "收入與支出各自記住上次選擇的分類，切換時自動恢復",
-    "不分類選項也會分別記住"
+    "日期年份清單展開時定位到目前選擇的年份",
+    "可編輯的 Google 日曆關聯事件儲存時間變更時同步至日曆",
+    "依事件權限與類型停用無法調整的日期或時間欄位",
+    "記住上次確認的 Google 匯入來源與日期範圍"
   ],
   "patches": [
     {
-      "fromVersionCode": 82,
+      "fromVersionCode": 83,
       "format": "stpatch-v1",
-      "url": "/downloads/spendtracker-1.3.79-from-82.stpatch",
-      "sha256": "78f666689ffbb4e7f97e1b91c2ae5c24fa610d0e14f6e0267474881dde069752",
-      "bytes": 4987928,
-      "baseSha256": "49e3103f6a3951d0a8c4ed142fc010990af337f535cf5c4e8166ca377b01c8be",
-      "baseBytes": 29426066
+      "url": "/downloads/spendtracker-1.3.80-from-83.stpatch",
+      "sha256": "8c23bfc345aa45e22b8bb96ab05ee8c2fe58b0831e7fadb110f58ebb035e7836",
+      "bytes": 6550942,
+      "baseSha256": "b4930dc88bf0b42dbe6b71f9bfb9b639eb231ad84f9cc385d5a6e4d76532c585",
+      "baseBytes": 29426174
     }
   ],
   "downloadPage": "/downloads/install.html"
